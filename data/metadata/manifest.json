@@ -1,0 +1,404 @@
+{
+  "generated_utc": "2026-12-13T23:11:17.994354+00:00",
+  "target_granule": "A2014066.1854",
+  "target_claim": {
+    "lat": 5.3686,
+    "lon": 94.1292,
+    "utc": "2014-03-07T18:55:37Z",
+    "source": "https://changingtimes.substack.com/p/mystery-point-of-light-found-in-weather"
+  },
+  "files": [
+    {
+      "product": "VNP02DNB",
+      "granule_id": "A2014055.1900",
+      "is_target": false,
+      "filename": "VNP02DNB.A2014055.1900.002.2021020235137.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP02DNB/VNP02DNB.A2014055.1900.002.2021020235137.nc",
+      "time_start": "2014-02-24T19:00:00.000Z",
+      "size_bytes": 41460144,
+      "sha256": "0d903d6f866c916122d715941e2e30e628b172bc34847960c52721252730b262"
+    },
+    {
+      "product": "VNP03DNB",
+      "granule_id": "A2014055.1900",
+      "is_target": false,
+      "filename": "VNP03DNB.A2014055.1900.002.2021020175633.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP03DNB/VNP03DNB.A2014055.1900.002.2021020175633.nc",
+      "time_start": "2014-02-24T19:00:00.000Z",
+      "size_bytes": 52856594,
+      "sha256": "32020f22115c8cd4298e2495e6a0c033fe1a6f0435bd65140ea8f994bc80e2d3"
+    },
+    {
+      "product": "VNP02DNB",
+      "granule_id": "A2014056.1842",
+      "is_target": false,
+      "filename": "VNP02DNB.A2014056.1842.002.2021021005253.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP02DNB/VNP02DNB.A2014056.1842.002.2021021005253.nc",
+      "time_start": "2014-02-25T18:42:00.000Z",
+      "size_bytes": 41506092,
+      "sha256": "3c97b5633eb5bc2e63e32aa906807acb1106097d45df7d721598470afe0e2155"
+    },
+    {
+      "product": "VNP03DNB",
+      "granule_id": "A2014056.1842",
+      "is_target": false,
+      "filename": "VNP03DNB.A2014056.1842.002.2021020182845.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP03DNB/VNP03DNB.A2014056.1842.002.2021020182845.nc",
+      "time_start": "2014-02-25T18:42:00.000Z",
+      "size_bytes": 54566612,
+      "sha256": "0bb3fbc044077de241d0bb25eb0403495cfbe2fe98e115570e9ec0cf4e24d26f"
+    },
+    {
+      "product": "VNP02DNB",
+      "granule_id": "A2014057.1824",
+      "is_target": false,
+      "filename": "VNP02DNB.A2014057.1824.002.2021021011016.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP02DNB/VNP02DNB.A2014057.1824.002.2021021011016.nc",
+      "time_start": "2014-02-26T18:24:00.000Z",
+      "size_bytes": 41157803,
+      "sha256": "d5ffedf3790190c831a92581e79740c9ee5651cdfcd8de5eb76c9e4a4b2ad0de"
+    },
+    {
+      "product": "VNP03DNB",
+      "granule_id": "A2014057.1824",
+      "is_target": false,
+      "filename": "VNP03DNB.A2014057.1824.002.2021020185202.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP03DNB/VNP03DNB.A2014057.1824.002.2021020185202.nc",
+      "time_start": "2014-02-26T18:24:00.000Z",
+      "size_bytes": 55288133,
+      "sha256": "979c833e5f274d5a735671c8628af5ed09b2d458da719a5073896f70d9ccb0da"
+    },
+    {
+      "product": "VNP02DNB",
+      "granule_id": "A2014058.1942",
+      "is_target": false,
+      "filename": "VNP02DNB.A2014058.1942.002.2021021013120.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP02DNB/VNP02DNB.A2014058.1942.002.2021021013120.nc",
+      "time_start": "2014-02-27T19:42:00.000Z",
+      "size_bytes": 41730326,
+      "sha256": "4c2ed7491f1306d5bc5c86c769e20f60e075b0d7b4673193b45bb166cff5069c"
+    },
+    {
+      "product": "VNP03DNB",
+      "granule_id": "A2014058.1942",
+      "is_target": false,
+      "filename": "VNP03DNB.A2014058.1942.002.2021020190744.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP03DNB/VNP03DNB.A2014058.1942.002.2021020190744.nc",
+      "time_start": "2014-02-27T19:42:00.000Z",
+      "size_bytes": 55992677,
+      "sha256": "42ed361d62fbe3d37630b9fef66e365e065c81feb1ceb92e78302ddeb0289a4d"
+    },
+    {
+      "product": "VNP02DNB",
+      "granule_id": "A2014059.1924",
+      "is_target": false,
+      "filename": "VNP02DNB.A2014059.1924.002.2021021023415.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP02DNB/VNP02DNB.A2014059.1924.002.2021021023415.nc",
+      "time_start": "2014-02-28T19:24:00.000Z",
+      "size_bytes": 41969690,
+      "sha256": "61addc82e6d34e230f72e2391a278d6f373aac0796b48bd145730be593e265fb"
+    },
+    {
+      "product": "VNP03DNB",
+      "granule_id": "A2014059.1924",
+      "is_target": false,
+      "filename": "VNP03DNB.A2014059.1924.002.2021020200519.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP03DNB/VNP03DNB.A2014059.1924.002.2021020200519.nc",
+      "time_start": "2014-02-28T19:24:00.000Z",
+      "size_bytes": 55638784,
+      "sha256": "bdd09a21cbbb29d905a2350b9fef3715ecbe5fe2c52b475a1f162149237d86cb"
+    },
+    {
+      "product": "VNP02DNB",
+      "granule_id": "A2014060.1906",
+      "is_target": false,
+      "filename": "VNP02DNB.A2014060.1906.002.2021021024951.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP02DNB/VNP02DNB.A2014060.1906.002.2021021024951.nc",
+      "time_start": "2014-03-01T19:06:00.000Z",
+      "size_bytes": 41764697,
+      "sha256": "6e9490defcc4f5adca6003c0bd890c5c8576ea48e22bc0bc3ce0214f8e5cf0c8"
+    },
+    {
+      "product": "VNP03DNB",
+      "granule_id": "A2014060.1906",
+      "is_target": false,
+      "filename": "VNP03DNB.A2014060.1906.002.2021020204147.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP03DNB/VNP03DNB.A2014060.1906.002.2021020204147.nc",
+      "time_start": "2014-03-01T19:06:00.000Z",
+      "size_bytes": 56920175,
+      "sha256": "22a6a0673ce50e2e3e236e0d4613cd4b7fedc96c04a31ead738737b0c150f613"
+    },
+    {
+      "product": "VNP02DNB",
+      "granule_id": "A2014061.1848",
+      "is_target": false,
+      "filename": "VNP02DNB.A2014061.1848.002.2021021030512.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP02DNB/VNP02DNB.A2014061.1848.002.2021021030512.nc",
+      "time_start": "2014-03-02T18:48:00.000Z",
+      "size_bytes": 41490079,
+      "sha256": "93a04757142fa0e363925df500ef3ee2b8fe2856cb1712bb2d73854e4af169b4"
+    },
+    {
+      "product": "VNP03DNB",
+      "granule_id": "A2014061.1848",
+      "is_target": false,
+      "filename": "VNP03DNB.A2014061.1848.002.2021020210758.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP03DNB/VNP03DNB.A2014061.1848.002.2021020210758.nc",
+      "time_start": "2014-03-02T18:48:00.000Z",
+      "size_bytes": 59220356,
+      "sha256": "e1af82fd7dfff59560a9e8e89b60654cfc5ccb1ea11d53c00f8f1ae4ae4e3da9"
+    },
+    {
+      "product": "VNP02DNB",
+      "granule_id": "A2014062.1830",
+      "is_target": false,
+      "filename": "VNP02DNB.A2014062.1830.002.2021021033336.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP02DNB/VNP02DNB.A2014062.1830.002.2021021033336.nc",
+      "time_start": "2014-03-03T18:30:00.000Z",
+      "size_bytes": 41485818,
+      "sha256": "3c448a77b420ffc54f9e322294bef370cbfdfb59c7240f6d15fb72c214c6c8be"
+    },
+    {
+      "product": "VNP03DNB",
+      "granule_id": "A2014062.1830",
+      "is_target": false,
+      "filename": "VNP03DNB.A2014062.1830.002.2021020214121.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP03DNB/VNP03DNB.A2014062.1830.002.2021020214121.nc",
+      "time_start": "2014-03-03T18:30:00.000Z",
+      "size_bytes": 59513731,
+      "sha256": "1ec4a457e8b0a0233d60830a0fd705ca458e3cb232bfc7b453d2b2f5a382075e"
+    },
+    {
+      "product": "VNP02DNB",
+      "granule_id": "A2014063.1948",
+      "is_target": false,
+      "filename": "VNP02DNB.A2014063.1948.002.2021021041401.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP02DNB/VNP02DNB.A2014063.1948.002.2021021041401.nc",
+      "time_start": "2014-03-04T19:48:00.000Z",
+      "size_bytes": 41168921,
+      "sha256": "4d3ac73d5bcf508d231b13156a73446a6fac448f2bd9e46be0e82c692e5683ef"
+    },
+    {
+      "product": "VNP03DNB",
+      "granule_id": "A2014063.1948",
+      "is_target": false,
+      "filename": "VNP03DNB.A2014063.1948.002.2021020231409.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP03DNB/VNP03DNB.A2014063.1948.002.2021020231409.nc",
+      "time_start": "2014-03-04T19:48:00.000Z",
+      "size_bytes": 57840874,
+      "sha256": "d01b26a3b5c6f5acf15bd66dcff3df2c085321df8add6ef7a738c5c7eecb1542"
+    },
+    {
+      "product": "VNP02DNB",
+      "granule_id": "A2014064.1930",
+      "is_target": false,
+      "filename": "VNP02DNB.A2014064.1930.002.2021021041330.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP02DNB/VNP02DNB.A2014064.1930.002.2021021041330.nc",
+      "time_start": "2014-03-05T19:30:00.000Z",
+      "size_bytes": 41864412,
+      "sha256": "65f291a29d71f3a97ef54632bb37dcb51e085494c035fe03f195da55fd5f36d6"
+    },
+    {
+      "product": "VNP03DNB",
+      "granule_id": "A2014064.1930",
+      "is_target": false,
+      "filename": "VNP03DNB.A2014064.1930.002.2021020234445.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP03DNB/VNP03DNB.A2014064.1930.002.2021020234445.nc",
+      "time_start": "2014-03-05T19:30:00.000Z",
+      "size_bytes": 56869401,
+      "sha256": "789636cb3bd2f92626f5a65a74d59c43091a77456fbf79c870eee2244ce4ca86"
+    },
+    {
+      "product": "VNP02DNB",
+      "granule_id": "A2014065.1912",
+      "is_target": false,
+      "filename": "VNP02DNB.A2014065.1912.002.2021021043721.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP02DNB/VNP02DNB.A2014065.1912.002.2021021043721.nc",
+      "time_start": "2014-03-06T19:12:00.000Z",
+      "size_bytes": 41599511,
+      "sha256": "4267c1003b1beb315bab91925cec51f5b8396e49933c5bab06b6311b93061e86"
+    },
+    {
+      "product": "VNP03DNB",
+      "granule_id": "A2014065.1912",
+      "is_target": false,
+      "filename": "VNP03DNB.A2014065.1912.002.2021021002912.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP03DNB/VNP03DNB.A2014065.1912.002.2021021002912.nc",
+      "time_start": "2014-03-06T19:12:00.000Z",
+      "size_bytes": 54489538,
+      "sha256": "74250cad0a358b5a16411d4fe8a225bc334d73db5899e6905d6850215ce3a244"
+    },
+    {
+      "product": "VNP02DNB",
+      "granule_id": "A2014066.1854",
+      "is_target": true,
+      "filename": "VNP02DNB.A2014066.1854.002.2021021045509.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP02DNB/VNP02DNB.A2014066.1854.002.2021021045509.nc",
+      "time_start": "2014-03-07T18:54:00.000Z",
+      "size_bytes": 41156760,
+      "sha256": "340e8c52aaedb0b0931677f83ad571e99032f55e645f7e9f6463ceb8e66425c9"
+    },
+    {
+      "product": "VNP03DNB",
+      "granule_id": "A2014066.1854",
+      "is_target": true,
+      "filename": "VNP03DNB.A2014066.1854.002.2021021011458.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP03DNB/VNP03DNB.A2014066.1854.002.2021021011458.nc",
+      "time_start": "2014-03-07T18:54:00.000Z",
+      "size_bytes": 53608686,
+      "sha256": "90cc82d8340f541dd391eb74e3588638351bcbbcf1d41e6ced63815528a6afed"
+    },
+    {
+      "product": "VNP02DNB",
+      "granule_id": "A2014067.1836",
+      "is_target": false,
+      "filename": "VNP02DNB.A2014067.1836.002.2021021051746.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP02DNB/VNP02DNB.A2014067.1836.002.2021021051746.nc",
+      "time_start": "2014-03-08T18:36:00.000Z",
+      "size_bytes": 41419280,
+      "sha256": "d6dd305427f07344756d0c16f546c20451749391c7a6e75713ddbf02e14887bc"
+    },
+    {
+      "product": "VNP03DNB",
+      "granule_id": "A2014067.1836",
+      "is_target": false,
+      "filename": "VNP03DNB.A2014067.1836.002.2021021021249.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP03DNB/VNP03DNB.A2014067.1836.002.2021021021249.nc",
+      "time_start": "2014-03-08T18:36:00.000Z",
+      "size_bytes": 54804756,
+      "sha256": "73e22d128c70af8c4e3e1a84cd42e0fc3107091b925a6a870ad8ddc2d322ef21"
+    },
+    {
+      "product": "VNP02DNB",
+      "granule_id": "A2014068.1954",
+      "is_target": false,
+      "filename": "VNP02DNB.A2014068.1954.002.2021021053632.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP02DNB/VNP02DNB.A2014068.1954.002.2021021053632.nc",
+      "time_start": "2014-03-09T19:54:00.000Z",
+      "size_bytes": 41076685,
+      "sha256": "d5d154f7153b348fa9e64b29d185e342cbb4899a7f4ee90b289b4e5ff24b17a5"
+    },
+    {
+      "product": "VNP03DNB",
+      "granule_id": "A2014068.1954",
+      "is_target": false,
+      "filename": "VNP03DNB.A2014068.1954.002.2021021024357.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP03DNB/VNP03DNB.A2014068.1954.002.2021021024357.nc",
+      "time_start": "2014-03-09T19:54:00.000Z",
+      "size_bytes": 55187444,
+      "sha256": "a0f155c2599ef695b1105ba0f763bb4c95a7e50f5e0875b1643a5db4c9827929"
+    },
+    {
+      "product": "VNP02DNB",
+      "granule_id": "A2014069.1936",
+      "is_target": false,
+      "filename": "VNP02DNB.A2014069.1936.002.2021021054829.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP02DNB/VNP02DNB.A2014069.1936.002.2021021054829.nc",
+      "time_start": "2014-03-10T19:36:00.000Z",
+      "size_bytes": 41099246,
+      "sha256": "2ef9bc4559dabbcd9ad0241eb4c698f69dcb60ff9f566d3f57cc1765cafb4704"
+    },
+    {
+      "product": "VNP03DNB",
+      "granule_id": "A2014069.1936",
+      "is_target": false,
+      "filename": "VNP03DNB.A2014069.1936.002.2021021030019.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP03DNB/VNP03DNB.A2014069.1936.002.2021021030019.nc",
+      "time_start": "2014-03-10T19:36:00.000Z",
+      "size_bytes": 54929978,
+      "sha256": "d2ca4f88e02461b695df1ef63ef6a6fee90d8a6a1b7823d241c7a384d468dd1e"
+    },
+    {
+      "product": "VNP02DNB",
+      "granule_id": "A2014070.1918",
+      "is_target": false,
+      "filename": "VNP02DNB.A2014070.1918.002.2021021061723.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP02DNB/VNP02DNB.A2014070.1918.002.2021021061723.nc",
+      "time_start": "2014-03-11T19:18:00.000Z",
+      "size_bytes": 40516968,
+      "sha256": "12ec2808302f2b3c1a3372fbbddb206cd2567de1776043e4edf726c2e885665f"
+    },
+    {
+      "product": "VNP03DNB",
+      "granule_id": "A2014070.1918",
+      "is_target": false,
+      "filename": "VNP03DNB.A2014070.1918.002.2021021032236.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP03DNB/VNP03DNB.A2014070.1918.002.2021021032236.nc",
+      "time_start": "2014-03-11T19:18:00.000Z",
+      "size_bytes": 54096630,
+      "sha256": "05cefdc3491a0aed5e0b3d4779fe954fcbf30f79902afea597c82849544723bf"
+    },
+    {
+      "product": "VNP02DNB",
+      "granule_id": "A2014071.1900",
+      "is_target": false,
+      "filename": "VNP02DNB.A2014071.1900.002.2021021063545.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP02DNB/VNP02DNB.A2014071.1900.002.2021021063545.nc",
+      "time_start": "2014-03-12T19:00:00.000Z",
+      "size_bytes": 40456196,
+      "sha256": "4fc789a2ad28ab0b7eeb1be407536bd299e738b4f75b94b30ca0695d17941432"
+    },
+    {
+      "product": "VNP03DNB",
+      "granule_id": "A2014071.1900",
+      "is_target": false,
+      "filename": "VNP03DNB.A2014071.1900.002.2021021034631.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP03DNB/VNP03DNB.A2014071.1900.002.2021021034631.nc",
+      "time_start": "2014-03-12T19:00:00.000Z",
+      "size_bytes": 53216900,
+      "sha256": "785a7cb92e645c5c4bc637b34170239dab061678d24eaea77dbd3fde7ecc32b4"
+    },
+    {
+      "product": "VNP02DNB",
+      "granule_id": "A2014072.1842",
+      "is_target": false,
+      "filename": "VNP02DNB.A2014072.1842.002.2021021065245.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP02DNB/VNP02DNB.A2014072.1842.002.2021021065245.nc",
+      "time_start": "2014-03-13T18:42:00.000Z",
+      "size_bytes": 40304846,
+      "sha256": "485e0e6ab8b9bb8be1d4387642150bce1cf98c260ba41954ae6f9f4e1a64235d"
+    },
+    {
+      "product": "VNP03DNB",
+      "granule_id": "A2014072.1842",
+      "is_target": false,
+      "filename": "VNP03DNB.A2014072.1842.002.2021021035353.nc",
+      "url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP03DNB/VNP03DNB.A2014072.1842.002.2021021035353.nc",
+      "time_start": "2014-03-13T18:42:00.000Z",
+      "size_bytes": 54530534,
+      "sha256": "bc9111ffc1ce7846976c3b6dca26e9210325c676d7e15ffe7379c3d7b5aa1ef0"
+    },
+    {
+      "product": "VNP02MOD",
+      "granule_id": "A2014066.1854",
+      "is_target": true,
+      "filename": "VNP02MOD.A2014066.1854.002.2021021045509.nc",
+      "size_bytes": 67155629,
+      "sha256": "de1b45fc3bb322c206fe1e76995eea07be9498cafd98a4664425a83460960391"
+    },
+    {
+      "product": "VNP03MOD",
+      "granule_id": "A2014066.1854",
+      "is_target": true,
+      "filename": "VNP03MOD.A2014066.1854.002.2021021011458.nc",
+      "size_bytes": 46248798,
+      "sha256": "6f366dec08675714a5044913b3ec9738926dc78fcefb10900de2ec596ddf97dd"
+    },
+    {
+      "product": "AUX",
+      "granule_id": "AUX",
+      "is_target": false,
+      "filename": "igrf14coeffs.txt",
+      "size_bytes": 42411,
+      "sha256": "8f8d88403028fc4ee92c4f38d97b46e0a87e2cfc496045b43c9e26c1d6b0903c"
+    },
+    {
+      "product": "AUX",
+      "granule_id": "AUX",
+      "is_target": false,
+      "filename": "ncep_r2_20140307_08.npz",
+      "size_bytes": 71586,
+      "sha256": "bc944d63c8fe73de877c1d608a80f0dd721e2c49359916d3777ca1bf3e9a4c6a"
+    }
+  ]
+}

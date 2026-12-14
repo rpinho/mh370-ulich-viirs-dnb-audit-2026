@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this forensic audit, code, or results, please cite it as below."
+type: software
+title: "Independent Pre-Registered 3-Model Forensic Audit of the Ulich & Bodin (2026) MH370 Suomi-NPP VIIRS DNB Claim"
+version: 1.0.0
+date-released: 2026-12-14
+license: CC-BY-4.0
+repository-code: "https://github.com/rpinho/mh370-ulich-viirs-dnb-audit-2026"
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+keywords:
+  - MH370
+  - VIIRS DNB
+  - Suomi-NPP
+  - satellite radiometry
+  - Inmarsat BTO BFO
+  - forensic audit
+  - look-elsewhere effect
