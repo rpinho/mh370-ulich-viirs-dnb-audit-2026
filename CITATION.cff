@@ -3,9 +3,17 @@ message: "If you use this forensic audit, code, or results, please cite it as be
 type: software
 title: "Independent Pre-Registered 3-Model Forensic Audit of the Ulich & Bodin (2026) MH370 Suomi-NPP VIIRS DNB Claim"
 version: 1.0.0
+doi: "10.5281/zenodo.25169855"
 date-released: 2026-12-14
 license: CC-BY-4.0
 repository-code: "https://github.com/rpinho/mh370-ulich-viirs-dnb-audit-2026"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25169855"
+    description: "Zenodo Version 1.0.0 DOI"
+  - type: doi
+    value: "10.5281/zenodo.25169854"
+    description: "Zenodo Concept DOI (all versions)"
 authors:
   - family-names: Pinho
     given-names: Ricardo

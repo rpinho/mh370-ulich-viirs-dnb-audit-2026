@@ -1,5 +1,7 @@
 # MH370 Independent 3-Model Forensic Audit: Ulich & Bodin (2026) VIIRS DNB "Point of Light" Claim
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25169855.svg)](https://doi.org/10.5281/zenodo.25169855)
+
 > **SOCIAL EMBARGO: no X/social until Ricardo's green light**
 
 An independent, pre-registered ([`FREEZE.md`](FREEZE.md)), 3-model forensic audit of Bobby Ulich & Fredrik Bodin's claim (Nov 24, 2026, Zenodo `doi:10.5281/zenodo.24509766`; *Changing Times*, Dec 13, 2026) that a `2014-03-07 18:55:37 UTC` Suomi-NPP VIIRS Day/Night Band (DNB) pixel near **`5.3686°N, 94.1292°E`** may represent Malaysia Airlines Flight MH370 in flight, constraining a 7th-Arc impact near `~37.4°S`.
@@ -36,6 +38,14 @@ python src/run_audit.py
 - Raw NASA LAADS Collection 2 granules (`VNP02DNB`, `VNP03DNB`, `VNP02MOD`, `VNP03MOD`, `> 5 MB` each) are excluded from this repository and SHA-256 verified in [`data/metadata/manifest.json`](data/metadata/manifest.json).
 - Auxiliary inputs required for the offline test suite (`data/aux/igrf14coeffs.txt` and `data/aux/ncep_r2_20140307_08.npz`) and the canonical R2 output (`results/audit_results.json`, canonical SHA-256 excluding `generated_utc`: `b2b60c3c6e45af36b0f6f89ad4542b094eec02ef8d044d0e8671dda0c83a0314`) are included.
 - Full documentation: [`FREEZE.md`](FREEZE.md), [`ASSUMPTIONS.md`](ASSUMPTIONS.md), [`RESULTS.md`](RESULTS.md), [`GRIEF.md`](GRIEF.md), [`REFEREE_R1.md`](REFEREE_R1.md), [`REFEREE_R2.md`](REFEREE_R2.md), [`STATUS.md`](STATUS.md), and [`LAUNCH_FACTS.md`](LAUNCH_FACTS.md).
+
+## Citation
+
+If you use this forensic audit, code, or results, please cite:
+
+> Pinho, R. (2026). *Independent Pre-Registered 3-Model Forensic Audit of the Ulich & Bodin (2026) MH370 Suomi-NPP VIIRS DNB Claim* (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25169855 (Concept DOI: https://doi.org/10.5281/zenodo.25169854)
+
+See [`CITATION.cff`](CITATION.cff) for machine-readable citation metadata.
 
 ## Authorship & AI-Assistance Disclosure
 

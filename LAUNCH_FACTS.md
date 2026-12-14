@@ -10,4 +10,5 @@
   - **38,000 ft parallax:** **`8.86 km`** (`4.78 NM`) ESE → **`(5.35715°N, 94.20832°E)`**.
   - **14 Moonless Comparison Nights Null:** Exact-spot recurrence **`0 / 14`**, optical-PSF **`P_LEE = 12.6% [±10 NM] / 48.9% [±30 NM] / 91.4% [75,000 km²]`**.
   - **7-Arc BTO+BFO+NCEP Fit (Exact IGRF-14):** Constant True Track **`TT = 185.84°, M0.828, χ²_red = 1.11` (`8 DOF`)**, fuel `36,496 kg` → **`37.36°S, 89.53°E`** (inside ATSB 2014–2016 searched latitude band `32.5°S–39.3°S`). Mode **MH** (`χ²_red = 12.74`) and Mode **TH** (`χ²_red = 6.16`) fail.
+- **Permanent Archive (Zenodo):** Version DOI [`10.5281/zenodo.25169855`](https://doi.org/10.5281/zenodo.25169855) | Concept DOI [`10.5281/zenodo.25169854`](https://doi.org/10.5281/zenodo.25169854) | GitHub: `https://github.com/rpinho/mh370-ulich-viirs-dnb-audit-2026`
 - **Verification & Artifacts:** `FREEZE.md`, `ASSUMPTIONS.md`, `RESULTS.md`, `GRIEF.md`, `REFEREE_R1.md`, `REFEREE_R2.md`, `STATUS.md`, `figures/fig1_ulich_viirs_audit.png`, `results/audit_results.json` (canonical SHA-256 `b2b60c3c6e45af36b0f6f89ad4542b094eec02ef8d044d0e8671dda0c83a0314`), `tests/test_forensic_pipeline.py` (**`9/9` passing**).
